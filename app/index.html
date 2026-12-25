@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/npm/; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src https://*.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Teleradiology test system</title>
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#17465f"><meta name="apple-mobile-web-app-title" content="Teleradiology">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101a22);--ink:light-dark(#10212e,#e8f0f4);--mut:light-dark(#4c606e,#a5b8c4);--line:light-dark(#c9d6de,#2f4452);--soft:light-dark(#e3f0f5,#1b2e3b);--act:light-dark(#17465f,#9fd6ec);--on:light-dark(#fff,#0c1c26);--red:light-dark(#b92b16,#ff9a86);--redbg:light-dark(#fde6e1,#43201b)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif}
+body.radiologist{color-scheme:dark;--bg:#0b141a;--soft:#1d3442;--line:#31495a;background:#0b141a;color:#e8f0f4}
+h1,h2,h3,p{margin:0}h1{font-size:24px;line-height:1.15}h2{font-size:22px;line-height:1.2}h3{font-size:16px}
+button,input,textarea,select{font:inherit;color:inherit}button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer}
+.go{background:var(--act);color:var(--on);border-color:var(--act);font-weight:700}button:disabled{opacity:.5}:focus-visible{outline:3px solid #e0762f;outline-offset:2px}
+label{display:grid;gap:4px;font-weight:700}label.ck{display:flex;gap:10px;font-weight:400}label.ck input{width:22px;height:22px;flex:none}
+input:not([type=checkbox],[type=range]),textarea,select{width:100%;min-height:44px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-weight:400}
+header{background:#17465f;color:#fff;padding:12px max(16px,2.5vw);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}header button{color:var(--ink)}
+.demo{background:var(--redbg);color:var(--red);padding:8px max(16px,2.5vw);font-weight:700}
+main{max-width:1320px;margin:auto;padding:20px max(16px,2.5vw) 60px}.g{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px}.v{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px}
+.st{display:grid;gap:14px;align-content:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{max-width:420px;margin:8vh auto}
+.m,small{font-size:14px;color:var(--mut)}.red{color:var(--red);font-weight:700}.box{background:var(--soft);padding:14px 16px;border-radius:6px}.alert{background:var(--redbg);padding:14px 16px;border-radius:6px}.pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.list{display:grid;gap:2px}.list button{display:grid;gap:2px;text-align:left;border:0;background:none;padding:12px}.list button[aria-current=true]{background:var(--soft)}
+.film{background:#05090b;border-radius:6px;overflow:auto;max-height:72vh;color:#dbe8ee}.film img{display:block;width:100%;height:auto}.qr{background:#fff;padding:12px;width:220px;border-radius:6px}.qr img{display:block;width:100%}
+hr{border:0;border-top:1px solid var(--line);width:100%}#say{position:fixed;left:16px;right:16px;bottom:16px;margin:auto;max-width:520px;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:6px}#say:empty{display:none}
+body.patient main{max-width:560px;font-size:18px}
+@media(max-width:1000px){.v{grid-template-columns:minmax(0,1fr)}}@media(max-width:680px){.g,.two{grid-template-columns:minmax(0,1fr)}.g.open>.st:first-child{display:none}}@media(min-width:681px){.back{display:none}}
+</style></head><body><div id="app"><main>Loading…</main></div><div id="say" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js" integrity="sha384-JcnsjUPPylna1s1fvi1u12X5qjY5OL56iySh75FdtrwhO/SWXgMjoVqcKyIIWOLk" crossorigin="anonymous" defer></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>
